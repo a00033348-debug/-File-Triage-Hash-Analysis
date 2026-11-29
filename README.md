@@ -8,8 +8,8 @@ The tool only reads files. It does not run or upload them.
 
 **The Script is broken into 3 files:**
 triage.py: The main program. Asks which folder to check and runs the other two files.
-analysis.py: Checks the files, hash_file() creates the file's SHA-256 hash, load_reference() reads the reference CSV, analyse_folder() checks and labels each file, and find_duplicates() finds files with similar contents.
-reporting.py: write_report() creates the report, prints the results and saves it as triage_report.txt.
+analysis.py: Checks the files, hash_file() creates the file's SHA-256 hash, load_reference() reads the reference CSV, analyse_folder() checks and labels each file, and find_dups() finds files with similar contents.
+reporting.py: report() creates the report, prints the results and saves it as triage_report.txt.
 
 **How to set it up**
 You must have Python 3 installed to make sure you have it do python --version
